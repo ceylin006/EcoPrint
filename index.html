@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>EcoPrint – Sustainable Materials</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <header class="site-header">
+    <h1>EcoPrint</h1>
+    <div class="lang-toggle" aria-label="language toggle">
+      <button id="lang-en" class="active">EN</button>
+      <button id="lang-tr">TR</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section aria-labelledby="material-selector-title" class="card">
+      <h2 id="material-selector-title" data-i18n="materialSelectorTitle">Material Selector</h2>
+      <div class="selector-row">
+        <div class="selector">
+          <label for="materialA" data-i18n="chooseMaterialA">Choose Material A</label>
+          <select id="materialA"></select>
+        </div>
+        <div class="selector">
+          <label for="materialB" data-i18n="chooseMaterialB">Choose Material B</label>
+          <select id="materialB"></select>
+        </div>
+        <div class="selector">
+          <label for="scenario" data-i18n="scenario">Scenario</label>
+          <select id="scenario">
+            <option value="default" selected>Default</option>
+            <option value="bedroom">Bedroom</option>
+            <option value="kitchen">Kitchen</option>
+            <option value="study">Study</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid-2">
+      <div class="card" aria-labelledby="dashboardA-title">
+        <h3 id="dashboardA-title" data-i18n="dashboardA">Dashboard – A</h3>
+        <div id="dashboardA" class="dashboard"></div>
+      </div>
+      <div class="card" aria-labelledby="dashboardB-title">
+        <h3 id="dashboardB-title" data-i18n="dashboardB">Dashboard – B</h3>
+        <div id="dashboardB" class="dashboard"></div>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="compare-title">
+      <h3 id="compare-title" data-i18n="compare">Comparison</h3>
+      <div id="compare" class="compare"></div>
+    </section>
+
+    <section class="card" aria-labelledby="about-title">
+      <h3 id="about-title" data-i18n="aboutData">About the data & formula</h3>
+      <p data-i18n="aboutText">
+        EcoScore = 0.30×CO2s + 0.20×Waters + 0.20×Durabilitys + 0.20×Toxicitys + 0.10×Recyclabilitys. 
+        Lower-is-better indicators (CO₂, Water, Toxicity) are inverted after min–max normalization. 
+        Higher-is-better indicators (Durability, Recyclability) use direct min–max. Ranges are defined in code.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>© 2025 EcoPrint – Demo for Personal Project</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
